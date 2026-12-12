@@ -4,7 +4,7 @@
 
 # Original Paper and Data
 
-## Please don't use or cite our page. You can check the original authors's paper and Github page:
+## This is an test copy for research experiment only. Please don't use or cite our page. You can check the original authors's paper and Github page:
 
 Authors' GitHub Page
 > https://github.com/Taher-Ghaleb/GHACompliance-EASE2026/tree/main
