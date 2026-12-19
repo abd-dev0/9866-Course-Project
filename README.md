@@ -5,13 +5,13 @@
 ### Folders
 In each folder, I created a test copy from the original dataset with the index.html page which hosts the test copy of the dataset.
 
-Experiment 1 test copy URL:
+Experiment 1 (PIPr dataset dataset) test copy URL:
 [https://abd-dev0.github.io/9866-Course-Project/Experiment1/](https://abd-dev0.github.io/9866-Course-Project/Experiment1/)
 
-Experiment 2 test copy URL:
+Experiment 2 (IaC Cost Patterns dataset) test copy URL:
 [https://abd-dev0.github.io/9866-Course-Project/Experiment2/](https://abd-dev0.github.io/9866-Course-Project/Experiment2/)
 
-Experiment 3 test copy URL:
+Experiment 3 (GHACompliance dataset) test copy URL:
 [https://abd-dev0.github.io/9866-Course-Project/Experiment3/](https://abd-dev0.github.io/9866-Course-Project/Experiment3/)
 
 You can provide this link to the F-UJI tool for FAIRness assessment.
